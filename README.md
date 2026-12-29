@@ -1,5 +1,6 @@
 auth0-user-gatekeeper
 ===
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/auth0-user-gatekeeper?label=version)](https://github.com/timo-reymann/auth0-user-gatekeeper/releases)
 [![Docker Pulls](https://img.shields.io/docker/pulls/timoreymann/auth0-user-gatekeeper?style=flat)](https://hub.docker.com/r/timoreymann/auth0-user-gatekeeper)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/auth0-user-gatekeeper)](https://github.com/timo-reymann/auth0-user-gatekeeper/blob/main/LICENSE)
@@ -11,28 +12,12 @@ auth0-user-gatekeeper
 
 Admit users to applications through auth0 based on mail address
 
-## Motivation
+
+## Background
 
 The auth0-user-gatekeeper is a simple way to admit users to applications based on their email address.
 
 It allows maintaining the allow list for mails and domains outside the auth0 tenant.
-
-## Components
-
-- Server
-    - written in Rust
-    - distributed as container image
-- node-lib
-    - written in TypeScript
-    - distributed as npm package
-- Auth0 action
-    - part of your tenant
-    - created and maintained by you per tenant
-
-## Features
-
-- Admit users based on an explicit mail address or domain
-- Reload configuration at runtime without a restart (failures in config will be logged; but not reloaded)
 
 ## Usage
 
@@ -161,3 +146,24 @@ You will have to create two actions for each tenant you want to use the gatekeep
 9. Drag it in the view after `Start`
 10. Click `Apply`
  
+
+## Components
+
+- Server
+    - written in Rust
+    - distributed as container image
+- node-lib
+    - written in TypeScript
+    - distributed as npm package
+- Auth0 action
+    - part of your tenant
+    - created and maintained by you per tenant
+
+## Features
+
+- Admit users based on an explicit mail address or domain
+- Reload configuration at runtime without a restart (failures in config will be logged; but not reloaded)
+
+## License
+
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
