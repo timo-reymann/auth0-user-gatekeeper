@@ -1,5 +1,10 @@
 auth0-user-gatekeeper
 ===
+
+<p align="center">
+	<img width="300" src="./.github/images/logo.png">
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/auth0-user-gatekeeper?label=version)](https://github.com/timo-reymann/auth0-user-gatekeeper/releases)
 [![Docker Pulls](https://img.shields.io/docker/pulls/timoreymann/auth0-user-gatekeeper?style=flat)](https://hub.docker.com/r/timoreymann/auth0-user-gatekeeper)
